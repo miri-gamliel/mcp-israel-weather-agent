@@ -1,0 +1,35 @@
+# --- Python Specific ---
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+ENV/
+
+# --- UV & Dependencies ---
+# Note: uv.lock is usually committed, but .venv is not.
+.python-version
+
+# --- Environment Variables (CRITICAL) ---
+# Never commit your API keys!
+.env
+.env.local
+
+# --- Playwright ---
+# Exclude browser binaries if they were installed locally in the project
+test-results/
+playwright-report/
+blob-report/
+playwright/.local-browsers
+
+# --- VS Code ---
+.vscode/
+
+# --- OS Specific ---
+.DS_Store
+Thumbs.db
+
+# --- My Project Specific ---
+# If you have logs or temporary weather data files
+*.log
